@@ -1,3 +1,8 @@
+---
+layout: default
+title: LittleLearners Privacy Policy
+---
+
 # Privacy Policy for LittleLearners
 
 **Effective date:** July 2, 2026
