@@ -6,7 +6,7 @@ title: LittleLearners Privacy Policy
 # Privacy Policy for LittleLearners
 
 **Effective date:** July 2, 2026
-**Last updated:** July 2, 2026
+**Last updated:** August 1, 2026
 
 ## Who we are
 
@@ -25,6 +25,13 @@ account, no login, and no internet connection during normal use.
 The only piece of information the app itself keeps is a single date — the day
 the app was first installed on the device. That date is used to run the 7-day
 free trial and is never shared with keefee or anyone else.
+
+One technical exception exists: the in-app purchasing component (made by
+Unity, the company whose game engine the app is built with) sends a random
+device identifier to Unity's servers so that the "Full Access" purchase works
+reliably. This identifier contains no name, email, location, or any other
+personal detail, and it is not used for advertising or tracking. See
+"In-app purchasing service (Unity)" below.
 
 ## What the app stores on the device
 
@@ -70,6 +77,34 @@ The app only receives a boolean signal from the platform: "this device has an
 unlocked purchase" or "it does not." No personal information from the
 transaction is stored inside the app.
 
+## In-app purchasing service (Unity)
+
+The purchase flow described above is implemented with **Unity In-App
+Purchasing**, a component made by Unity Technologies (the maker of the game
+engine LittleLearners is built with). When the app starts this component,
+Unity's service assigns and transmits a **random device/installation
+identifier** to Unity's servers. In Google Play's data-safety vocabulary this
+is a "Device or other ID."
+
+About this identifier:
+
+- It is a random value; it is **not** your name, email address, phone number,
+  advertising ID, or location, and it cannot be used by keefee to identify you
+  or your child.
+- It is used **only** to make purchases work reliably and to prevent fraud
+  (for example, restoring "Full Access" correctly on the same device).
+- It is **not** used for advertising, marketing, profiling, or tracking of any
+  kind, and it is never sold.
+- Unity processes it as a service provider on our behalf. Unity's own privacy
+  policy is available at <https://unity.com/legal/privacy-policy>.
+- Under COPPA, an identifier used solely to support the internal operations of
+  an app (such as processing a purchase) is permitted without parental
+  consent, and that is the only way it is used here.
+
+If you would like this identifier deleted, contact us at the email address at
+the bottom of this page and we will submit the deletion request to Unity on
+your behalf.
+
 ## No advertising
 
 LittleLearners contains no advertising. There are no advertising networks, no
@@ -81,14 +116,16 @@ while using the app.
 LittleLearners does not use Firebase, Google Analytics, Meta SDK, or any other
 analytics or tracking service. We do not collect usage data, crash logs, or
 diagnostic reports. We have no way to observe how your child uses the app.
+The Unity purchasing identifier described above is not used to track usage or
+build any kind of profile.
 
 ## No sharing with third parties
 
-Because the app does not collect personal information, there is nothing to
-share. keefee does not sell, rent, trade, or transfer any user data to any
-third party for any purpose. The only external services the app relies on are
-Google Play Billing / Apple App Store for purchases and the operating system's
-own backup services described above.
+keefee does not sell, rent, trade, or transfer any user data to any third
+party for any purpose. The only external services the app relies on are
+Google Play Billing / Apple App Store for payment processing, Unity's
+purchasing service described above (acting as our service provider), and the
+operating system's own backup services described above.
 
 ## Children's privacy
 
@@ -102,9 +139,12 @@ and have built the app to comply with:
 - The Google Play Families Policy
 - The Apple App Store Kids Category rules
 
-Because the app does not knowingly collect any personal information from any
-user — child or adult — no verifiable parental consent is required for its
-normal use, and there is no personal data to erase or export upon request.
+The app does not knowingly collect any personal information from any user —
+child or adult. The only value transmitted off the device is the random
+purchasing identifier described above, which is used solely to support the
+app's internal operations (processing purchases). Under COPPA and the Play
+Families Policy this does not require verifiable parental consent. You may
+request its deletion at any time using the contact address below.
 
 If, despite our design, you believe any personal information has been
 collected about a child through this app, please contact us at the address
@@ -116,8 +156,9 @@ At any time you have the right to:
 
 - Stop using the app and uninstall it from the device
 - Contact us with questions or concerns about this policy
-- Ask us what, if anything, is stored (we will confirm the trial date is the
-  only item)
+- Ask us what, if anything, is stored (the trial date on the device, plus the
+  random Unity purchasing identifier described above)
+- Ask us to have the Unity purchasing identifier deleted
 
 Because there is no user account and no server, there is no login, no password
 reset, and no data-download portal. Uninstalling the app removes its local data
