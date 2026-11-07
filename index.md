@@ -6,7 +6,7 @@ title: LittleLearners Privacy Policy
 # Privacy Policy for LittleLearners
 
 **Effective date:** July 2, 2026
-**Last updated:** August 1, 2026
+**Last updated:** November 7, 2026
 
 ## Who we are
 
@@ -24,7 +24,9 @@ account, no login, and no internet connection during normal use.
 
 The only piece of information the app itself keeps is a single date — the day
 the app was first installed on the device. That date is used to run the 7-day
-free trial and is never shared with keefee or anyone else.
+free trial and is never shared with keefee or anyone else. To stop the trial
+being restarted by reinstalling, that date is backed up to the Google account
+signed in on the device — see "How we prevent repeated free trials" below.
 
 One technical exception exists: the in-app purchasing component (made by
 Unity, the company whose game engine the app is built with) sends a random
@@ -45,25 +47,56 @@ device, inside the app's own private storage area:
 This information stays in the device's normal per-app storage. It is not
 transmitted to keefee, our servers (we have none), or any third party.
 
-## Cloud backup by the operating system
+## How we prevent repeated free trials
 
-Both Android and iOS include a built-in backup service that saves small amounts
-of app data to the user's own cloud account. LittleLearners uses these standard
-services to remember the trial date so that a user cannot restart the 7-day
-trial by uninstalling and reinstalling the app on the same account.
+LittleLearners offers its 7-day free trial **once per Google account**. To
+stop the trial from being restarted by uninstalling and reinstalling the app,
+the app relies **only on the Google account already signed in on the device**
+— nothing else.
 
-- **On Android**, Google's Auto Backup for Apps automatically copies the app's
-  private preferences file to the user's own Google Drive account under a
-  hidden App Data folder. This backup is created and managed by Google, uses
-  the user's own Google Drive quota, and is only accessible to the same app on
-  the same Google account. keefee cannot access it.
-- **On iOS**, Apple's iCloud Key-Value Store keeps the trial date synced across
-  the user's own Apple ID. It is created and managed by Apple, uses the user's
-  own iCloud quota, and is only accessible to the same app on the same Apple
-  ID. keefee cannot access it.
+**How it works**
 
-In both cases the only value stored is the trial-anchor date. No personal
-information is placed in either cloud store.
+- When the app is installed for the first time, it records a single value: the
+  **date of that first installation**.
+- Android's built-in **Auto Backup** service, which is operated by Google,
+  saves that date into a private, hidden backup area of the Google account
+  signed in on the device.
+- If the app is later reinstalled — on the same device or a new one — using the
+  same Google account, Android restores that date automatically, and the trial
+  continues from the original installation date instead of starting again.
+- On Apple devices, the same single date is kept in the same way in the Apple
+  ID's iCloud Key-Value storage, operated by Apple.
+
+**What is stored — and what is not**
+
+- The **only** value stored for this purpose is the first-installation date.
+- The app never reads, requests, or stores your Google account name, email
+  address, phone number, contacts, or any other account details. There is no
+  login, no sign-in screen, and no account of our own.
+- No name, email address, phone number, postal address, location, photo, or any
+  other personal or contact information is collected to prevent repeated
+  installations.
+
+**Who holds this data**
+
+The backup is held by **Google, inside your own Google account**, under
+Google's control and Google's privacy policy. keefee does not receive a copy of
+it, has no server on which to store it, and has no ability to view, change, or
+delete it.
+
+**Why we cannot delete it**
+
+We cannot delete data we do not have. Because keefee never receives or holds
+this record, there is nothing on our side to delete, and we are unable to
+remove it from your Google account on your behalf. Its retention is also
+intentional and limited: the record exists solely so that the free trial is
+provided once per Google account, and keeping it is what prevents the trial
+from being reset through repeated installation.
+
+This record is used for no other purpose. It is not used for advertising,
+tracking, or profiling, and it is never shared or sold. It remains part of your
+Google account and is governed by Google's own account and backup settings, not
+by keefee.
 
 ## Purchases
 
@@ -92,7 +125,9 @@ About this identifier:
   advertising ID, or location, and it cannot be used by keefee to identify you
   or your child.
 - It is used **only** to make purchases work reliably and to prevent fraud
-  (for example, restoring "Full Access" correctly on the same device).
+  (for example, restoring "Full Access" correctly on the same device). It is
+  **not** used to limit installations or free trials — only the Google account
+  backup described above is used for that.
 - It is **not** used for advertising, marketing, profiling, or tracking of any
   kind, and it is never sold.
 - Unity processes it as a service provider on our behalf. Unity's own privacy
@@ -162,9 +197,9 @@ At any time you have the right to:
 
 Because there is no user account and no server, there is no login, no password
 reset, and no data-download portal. Uninstalling the app removes its local data
-from the device. The trial-date backup in Google Drive or iCloud is managed by
-Google or Apple respectively and can be reviewed or deleted through those
-providers' account settings.
+from the device. The first-installation date backed up to your Google account
+(or Apple ID) is held by Google (or Apple), not by keefee, so keefee cannot
+delete it — see "Why we cannot delete it" above.
 
 ## Data location and transfers
 
